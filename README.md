@@ -2,13 +2,13 @@
 
 Godot project that uses [godot-csound](https://github.com/nonameentername/godot-csound/) and [godot-distrho](https://github.com/nonameentername/godot-distrho/) to build a synthesizer.
 
-Currently works with Godot v4.7 stable release.
+Currently works with Godot v4.8 stable release.
 
 GodotSyth running in the browser [godot-synths](https://nonameentername.github.io/godot-synths/godot-synths.html)
 
 ![godot-synths](https://github.com/nonameentername/godot-synths/blob/main/godot-synths.png)
 
-Currently works with **Godot 4.7 stable**.
+Currently works with **Godot 4.8 stable**.
 
 ## Build
 
