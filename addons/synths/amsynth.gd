@@ -24,7 +24,7 @@ var save_button: Button
 
 var presets: Array[String] = []
 
-func _get_property_list():
+func _get_property_list() -> Array[Dictionary]:
 	var properties: Array[Dictionary] = []
 
 	var csound_names: String
